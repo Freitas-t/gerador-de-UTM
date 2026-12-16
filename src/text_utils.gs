@@ -8,7 +8,10 @@ function normalizarTexto(texto){
    .toLowerCase()
    .replaceAll(" ", "_")
    .normalize("NFD")
-   .replace(/[\u0300-\u036f]/g, "");
+   .replace(/[\u0300-\u036f]/g, "")
+   .replace(/[^a-z0-9_]/g, "")
+   .replace(/_+/g, "_")
+   .replace(/^_+|_+$/g, "");
 }
 
 function normalizarData(data){

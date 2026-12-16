@@ -5,7 +5,7 @@ function onOpen() {
   ui
     .createMenu("UTMs")
     .addItem("Abrir gerador", "abrirSidebar")
-    .addSeparator()
-    .addItem("Limpar Resultados", "limparResultados")
+    //.addSeparator()
+    //.addItem("Limpar Resultados", "limparResultados")
     .addToUi();
 }
